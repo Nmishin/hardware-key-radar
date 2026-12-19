@@ -1,0 +1,2268 @@
+{
+ "123-reg.co.uk": {
+  "level": "key",
+  "doc": "https://www.123-reg.co.uk/support/my-account/how-do-i-enable-2-step-verification-on-my-account/",
+  "notes": ""
+ },
+ "1password.ca": {
+  "level": "key",
+  "doc": "https://support.1password.com/two-factor-authentication/",
+  "notes": "Teams using Duo with 1Password can't enable other 2FA methods. Non-U2F Hardware tokens and custom software methods are only available through Duo."
+ },
+ "1password.com": {
+  "level": "key",
+  "doc": "https://support.1password.com/two-factor-authentication/",
+  "notes": "Teams using Duo with 1Password can't enable other 2FA methods. Non-U2F Hardware tokens and custom software methods are only available through Duo."
+ },
+ "1password.eu": {
+  "level": "key",
+  "doc": "https://support.1password.com/two-factor-authentication/",
+  "notes": "Teams using Duo with 1Password can't enable other 2FA methods. Non-U2F Hardware tokens and custom software methods are only available through Duo."
+ },
+ "accounts.nintendo.com": {
+  "level": "passkey",
+  "doc": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/62531",
+  "notes": ""
+ },
+ "adafruit.com": {
+  "level": "key",
+  "doc": "https://learn.adafruit.com/how-to-set-up-2-factor-authentication-on-adafruit",
+  "notes": ""
+ },
+ "adobe.com": {
+  "level": "passkey",
+  "doc": "https://helpx.adobe.com/manage-account/using/secure-sign-in-with-passkey.html",
+  "notes": ""
+ },
+ "aero.zip": {
+  "level": "key",
+  "doc": "https://aero.zip/faq/2fa-support",
+  "notes": ""
+ },
+ "afternic.com": {
+  "level": "key",
+  "doc": "https://help.afternic.com/s/article/How-can-I-set-up-Two-Factor-Authentication-for-my-account",
+  "notes": ""
+ },
+ "aha.io": {
+  "level": "key",
+  "doc": "https://www.aha.io/support/ideas/ideas/settings/account-settings#security-and-single-sign-on",
+  "notes": "2FA is only available through Duo."
+ },
+ "airasia.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "aliexpress.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "amazon.ae": {
+  "level": "passkey",
+  "doc": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TPphmhSWBgcI9Ak87p",
+  "notes": "Passkeys must be activated individually on different regional Amazon sites, such as UK and DE."
+ },
+ "amazon.ca": {
+  "level": "passkey",
+  "doc": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TPphmhSWBgcI9Ak87p",
+  "notes": "Passkeys must be activated individually on different regional Amazon sites, such as UK and DE."
+ },
+ "amazon.cn": {
+  "level": "passkey",
+  "doc": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TPphmhSWBgcI9Ak87p",
+  "notes": "Passkeys must be activated individually on different regional Amazon sites, such as UK and DE."
+ },
+ "amazon.co.jp": {
+  "level": "passkey",
+  "doc": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TPphmhSWBgcI9Ak87p",
+  "notes": "Passkeys must be activated individually on different regional Amazon sites, such as UK and DE."
+ },
+ "amazon.co.uk": {
+  "level": "passkey",
+  "doc": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TPphmhSWBgcI9Ak87p",
+  "notes": "Passkeys must be activated individually on different regional Amazon sites, such as UK and DE."
+ },
+ "amazon.com": {
+  "level": "passkey",
+  "doc": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TPphmhSWBgcI9Ak87p",
+  "notes": "Passkeys must be activated individually on different regional Amazon sites, such as UK and DE.",
+  "exact": true
+ },
+ "amazon.com.au": {
+  "level": "passkey",
+  "doc": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TPphmhSWBgcI9Ak87p",
+  "notes": "Passkeys must be activated individually on different regional Amazon sites, such as UK and DE."
+ },
+ "amazon.com.br": {
+  "level": "passkey",
+  "doc": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TPphmhSWBgcI9Ak87p",
+  "notes": "Passkeys must be activated individually on different regional Amazon sites, such as UK and DE."
+ },
+ "amazon.com.mx": {
+  "level": "passkey",
+  "doc": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TPphmhSWBgcI9Ak87p",
+  "notes": "Passkeys must be activated individually on different regional Amazon sites, such as UK and DE."
+ },
+ "amazon.com.tr": {
+  "level": "passkey",
+  "doc": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TPphmhSWBgcI9Ak87p",
+  "notes": "Passkeys must be activated individually on different regional Amazon sites, such as UK and DE."
+ },
+ "amazon.de": {
+  "level": "passkey",
+  "doc": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TPphmhSWBgcI9Ak87p",
+  "notes": "Passkeys must be activated individually on different regional Amazon sites, such as UK and DE."
+ },
+ "amazon.es": {
+  "level": "passkey",
+  "doc": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TPphmhSWBgcI9Ak87p",
+  "notes": "Passkeys must be activated individually on different regional Amazon sites, such as UK and DE."
+ },
+ "amazon.fr": {
+  "level": "passkey",
+  "doc": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TPphmhSWBgcI9Ak87p",
+  "notes": "Passkeys must be activated individually on different regional Amazon sites, such as UK and DE."
+ },
+ "amazon.in": {
+  "level": "passkey",
+  "doc": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TPphmhSWBgcI9Ak87p",
+  "notes": "Passkeys must be activated individually on different regional Amazon sites, such as UK and DE."
+ },
+ "amazon.it": {
+  "level": "passkey",
+  "doc": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TPphmhSWBgcI9Ak87p",
+  "notes": "Passkeys must be activated individually on different regional Amazon sites, such as UK and DE."
+ },
+ "amazon.nl": {
+  "level": "passkey",
+  "doc": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TPphmhSWBgcI9Ak87p",
+  "notes": "Passkeys must be activated individually on different regional Amazon sites, such as UK and DE."
+ },
+ "amazon.sa": {
+  "level": "passkey",
+  "doc": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TPphmhSWBgcI9Ak87p",
+  "notes": "Passkeys must be activated individually on different regional Amazon sites, such as UK and DE."
+ },
+ "amazon.se": {
+  "level": "passkey",
+  "doc": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TPphmhSWBgcI9Ak87p",
+  "notes": "Passkeys must be activated individually on different regional Amazon sites, such as UK and DE."
+ },
+ "amazon.sg": {
+  "level": "passkey",
+  "doc": "https://www.amazon.com/gp/help/customer/display.html?nodeId=TPphmhSWBgcI9Ak87p",
+  "notes": "Passkeys must be activated individually on different regional Amazon sites, such as UK and DE."
+ },
+ "ameriprise.com": {
+  "level": "passkey",
+  "doc": "https://www.ameriprise.com/customer-service/passkey-faq",
+  "notes": ""
+ },
+ "appleid.apple.com": {
+  "level": "key",
+  "doc": "https://support.apple.com/en-us/102660",
+  "notes": "At least two security keys must be registered. Once enabled, signing in on a new device or the web requires a key or a nearby trusted Apple device."
+ },
+ "arbeitsagentur.de": {
+  "level": "passkey",
+  "doc": "https://www.arbeitsagentur.de/passkey",
+  "notes": ""
+ },
+ "astrogaming.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "asu.edu": {
+  "level": "key",
+  "doc": "https://getprotected.asu.edu/services/identity-and-access-management/duo-two-factor-authentication",
+  "notes": ""
+ },
+ "auth0.com": {
+  "level": "key",
+  "doc": "https://auth0.com/docs/secure/multi-factor-authentication/enable-mfa",
+  "notes": ""
+ },
+ "aws.amazon.com": {
+  "level": "key",
+  "doc": "https://aws.amazon.com/iam/features/mfa/",
+  "notes": ""
+ },
+ "azure.microsoft.com": {
+  "level": "passkey",
+  "doc": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-passwordless",
+  "notes": ""
+ },
+ "bankofamerica.com": {
+  "level": "key",
+  "doc": "https://www.bankofamerica.com/security-center/online-banking/",
+  "notes": "Mobile apps only use SMS 2FA"
+ },
+ "basecamp.com": {
+  "level": "key",
+  "doc": "https://3.basecamp-help.com/article/443--",
+  "notes": ""
+ },
+ "battle.net": {
+  "level": "passkey",
+  "doc": "https://support.blizzard.com/help/article/380922",
+  "notes": ""
+ },
+ "berkeley.edu": {
+  "level": "key",
+  "doc": "https://calnetweb.berkeley.edu/calnet-2-step",
+  "notes": ""
+ },
+ "bestbuy.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "bigpond.com": {
+  "level": "passkey",
+  "doc": "https://www.telstra.com.au/support/account-payment/set-up-and-manage-a-passkey",
+  "notes": ""
+ },
+ "bigpond.com.au": {
+  "level": "passkey",
+  "doc": "https://www.telstra.com.au/support/account-payment/set-up-and-manage-a-passkey",
+  "notes": ""
+ },
+ "binance.com": {
+  "level": "key",
+  "doc": "https://www.binance.com/en/support/faq/c-1?navId=1#11",
+  "notes": ""
+ },
+ "bitbucket.org": {
+  "level": "key",
+  "doc": "https://support.atlassian.com/bitbucket-cloud/docs/enable-two-step-verification/",
+  "notes": "An SSH key must be associated with your account to enable 2FA."
+ },
+ "bitcoin.de": {
+  "level": "otp",
+  "doc": "https://www.bitcoin.de/de/faq/was-ist-die-2-step-verification-2-faktor-authentifizierung/46.html",
+  "notes": ""
+ },
+ "bitfinex.com": {
+  "level": "key",
+  "doc": "https://support.bitfinex.com/hc/en-us/sections/900000097443",
+  "notes": ""
+ },
+ "bitgo.com": {
+  "level": "key",
+  "doc": "",
+  "notes": ""
+ },
+ "bitmex.com": {
+  "level": "otp",
+  "doc": "https://blog.bitmex.com/use-two-factor-authentication-and-dont-reuse-passwords/",
+  "notes": "At most one 2FA method can be enabled at any time."
+ },
+ "bitwarden.com": {
+  "level": "key",
+  "doc": "https://help.bitwarden.com/article/setup-two-step-login/",
+  "notes": "2FA methods vary depending on price plan. SMS & Call requires Duo integration"
+ },
+ "blizzard.com": {
+  "level": "passkey",
+  "doc": "https://support.blizzard.com/help/article/380922",
+  "notes": ""
+ },
+ "blockchain.com": {
+  "level": "otp",
+  "doc": "https://support.blockchain.com/hc/en-us/articles/4417080375316",
+  "notes": ""
+ },
+ "blockchain.info": {
+  "level": "otp",
+  "doc": "https://support.blockchain.com/hc/en-us/articles/4417080375316",
+  "notes": ""
+ },
+ "bofa.com": {
+  "level": "key",
+  "doc": "https://www.bankofamerica.com/security-center/online-banking/",
+  "notes": "Mobile apps only use SMS 2FA"
+ },
+ "bolt.eu": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "booking.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "boursobank.com": {
+  "level": "passkey",
+  "doc": "https://www.boursobank.com/aide-en-ligne/securite/proteger-mon-espace-client/question/5165516",
+  "notes": ""
+ },
+ "braintreepayments.com": {
+  "level": "key",
+  "doc": "https://developer.paypal.com/braintree/articles/risk-and-security/control-panel-security/two-factor-authentication",
+  "notes": ""
+ },
+ "braunhousehold.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "bridgecrest.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "britishairways.com": {
+  "level": "key",
+  "doc": "",
+  "notes": "Set-up requires linking one of the following services with your BA account: Qatar, Iberia, Uber"
+ },
+ "bu.edu": {
+  "level": "key",
+  "doc": "https://www.bu.edu/tech/support/duo/",
+  "notes": ""
+ },
+ "bumble.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "byu.edu": {
+  "level": "key",
+  "doc": "https://duo.byu.edu/",
+  "notes": ""
+ },
+ "calpoly.edu": {
+  "level": "key",
+  "doc": "https://calpoly.atlassian.net/wiki/spaces/CPKB/pages/3539066",
+  "notes": ""
+ },
+ "caltech.edu": {
+  "level": "otp",
+  "doc": "https://www.imss.caltech.edu/services/security/mfa/self-enrollment",
+  "notes": "SMS-capable phone required for initial setup."
+ },
+ "canadiantire.ca": {
+  "level": "passkey",
+  "doc": "https://triangle.canadiantire.ca/en/my-account/account-settings/passkey.html",
+  "notes": ""
+ },
+ "canva.com": {
+  "level": "passkey",
+  "doc": "https://www.canva.com/help/passkey-log-in/",
+  "notes": ""
+ },
+ "capitalone.com": {
+  "level": "passkey",
+  "doc": "https://www.capitalone.com/help-center/credit-cards/passkey-support/",
+  "notes": ""
+ },
+ "caremark.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "carnival.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "changelly.com": {
+  "level": "otp",
+  "doc": "https://support.changelly.com/en/support/solutions/articles/14000111533",
+  "notes": ""
+ },
+ "chase.com": {
+  "level": "passkey",
+  "doc": "https://www.chase.com/digital/resources/privacy-security/security/how-you-can-protect",
+  "notes": "Passkeys only work on the web."
+ },
+ "chat.google.com": {
+  "level": "key",
+  "doc": "https://safety.google/authentication/",
+  "notes": ""
+ },
+ "chatgpt.com": {
+  "level": "passkey",
+  "doc": "https://help.openai.com/articles/20001039",
+  "notes": ""
+ },
+ "classlink.com": {
+  "level": "key",
+  "doc": "https://www.classlink.com/solutions/multi-factor-authentication",
+  "notes": ""
+ },
+ "clemson.edu": {
+  "level": "key",
+  "doc": "https://2fa.app.clemson.edu/",
+  "notes": ""
+ },
+ "cloud.google.com": {
+  "level": "key",
+  "doc": "https://safety.google/authentication/",
+  "notes": ""
+ },
+ "cloud.ibm.com": {
+  "level": "key",
+  "doc": "https://cloud.ibm.com/docs/account?topic=account-enablemfa",
+  "notes": ""
+ },
+ "cloud.oracle.com": {
+  "level": "key",
+  "doc": "https://docs.oracle.com/en/cloud/paas/identity-cloud/uaids/configure-authentication-factors.html",
+  "notes": ""
+ },
+ "cloud66.com": {
+  "level": "key",
+  "doc": "https://help.cloud66.com/node/account/two-factor-authentication.html",
+  "notes": ""
+ },
+ "cloudflare.com": {
+  "level": "key",
+  "doc": "https://developers.cloudflare.com/fundamentals/setup/account/account-security/2fa/",
+  "notes": ""
+ },
+ "cloze.com": {
+  "level": "passkey",
+  "doc": "https://help.cloze.com/article/2729-how-do-i-sign-in-with-a-passkey",
+  "notes": ""
+ },
+ "cmu.edu": {
+  "level": "key",
+  "doc": "https://www.cmu.edu/computing/services/security/identity-access/authentication/how-to/use2fa-weblogin.html",
+  "notes": ""
+ },
+ "codeberg.org": {
+  "level": "key",
+  "doc": "https://docs.codeberg.org/security/2fa/",
+  "notes": ""
+ },
+ "coinbase.com": {
+  "level": "key",
+  "doc": "https://help.coinbase.com/en/coinbase/getting-started/verify-my-account/how-do-i-set-up-2-factor-authentication",
+  "notes": ""
+ },
+ "colorado.edu": {
+  "level": "key",
+  "doc": "https://oit.colorado.edu/services/identity-access-management/duo-multi-factor-authentication",
+  "notes": ""
+ },
+ "columbia.edu": {
+  "level": "key",
+  "doc": "https://www.cuit.columbia.edu/mfa",
+  "notes": ""
+ },
+ "compose.com": {
+  "level": "key",
+  "doc": "https://www.compose.com/articles/introducing-fido-universal-2nd-factor-authentication/",
+  "notes": ""
+ },
+ "connectwise.com": {
+  "level": "otp",
+  "doc": "https://docs.connectwise.com/ConnectWise_Control_Documentation/Get_started/Administration_page/Security_page/Enable_two-factor_authentication_for_host_accounts",
+  "notes": ""
+ },
+ "cornell.edu": {
+  "level": "key",
+  "doc": "https://it.cornell.edu/twostep",
+  "notes": ""
+ },
+ "cpoms.co.uk": {
+  "level": "key",
+  "doc": "https://raptor.my.site.com/CPOMS/s/article/CPOMS-Login-Help-Guide-4cb23e40",
+  "notes": ""
+ },
+ "cpoms.net": {
+  "level": "key",
+  "doc": "https://raptor.my.site.com/CPOMS/s/article/CPOMS-Login-Help-Guide-4cb23e40",
+  "notes": ""
+ },
+ "cpp.edu": {
+  "level": "key",
+  "doc": "https://cpp.service-now.com/ehelp?id=kb_article&sys_id=ed4dcbc3dbeb1f449bba68461b96198e",
+  "notes": ""
+ },
+ "cron-job.org": {
+  "level": "otp",
+  "doc": "",
+  "notes": ""
+ },
+ "crowdin.com": {
+  "level": "key",
+  "doc": "https://support.crowdin.com/account-settings/#two-factor-authentication",
+  "notes": ""
+ },
+ "crowdsupply.com": {
+  "level": "key",
+  "doc": "",
+  "notes": ""
+ },
+ "cvs.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "deakin.edu.au": {
+  "level": "key",
+  "doc": "https://help.deakin.edu.au/ithelp?id=kb_article&sysparm_article=KB0013804",
+  "notes": ""
+ },
+ "delinea.com": {
+  "level": "key",
+  "doc": "https://docs.delinea.com/ss/10.8.0/authentication/two-factor-authentication",
+  "notes": ""
+ },
+ "dell.com": {
+  "level": "passkey",
+  "doc": "https://www.dell.com/en-uk/lp/protect-your-account-faq",
+  "notes": ""
+ },
+ "delonghi.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "dinero.dk": {
+  "level": "key",
+  "doc": "https://dinero.dk/support/to-faktor-login",
+  "notes": ""
+ },
+ "directnic.com": {
+  "level": "otp",
+  "doc": "https://directnic.com/knowledge/article/137",
+  "notes": ""
+ },
+ "discord.com": {
+  "level": "key",
+  "doc": "https://support.discord.com/hc/en-us/articles/219576828",
+  "notes": ""
+ },
+ "discordapp.com": {
+  "level": "key",
+  "doc": "https://support.discord.com/hc/en-us/articles/219576828",
+  "notes": ""
+ },
+ "dmarcian.com": {
+  "level": "key",
+  "doc": "https://dmarcian.com/secure-dmarcian-2fa/",
+  "notes": ""
+ },
+ "dnsimple.com": {
+  "level": "key",
+  "doc": "https://support.dnsimple.com/articles/two-factor-authentication/",
+  "notes": ""
+ },
+ "docusign.com": {
+  "level": "passkey",
+  "doc": "https://support.docusign.com/s/document-item?bundleId=jux1643235969954&topicId=niw1651694673085.html",
+  "notes": ""
+ },
+ "doppler.com": {
+  "level": "key",
+  "doc": "https://docs.doppler.com/docs/multi-factor-authentication",
+  "notes": ""
+ },
+ "dreamhost.com": {
+  "level": "otp",
+  "doc": "https://help.dreamhost.com/hc/en-us/articles/216013897",
+  "notes": ""
+ },
+ "drive.google.com": {
+  "level": "key",
+  "doc": "https://safety.google/authentication/",
+  "notes": ""
+ },
+ "dropbox.com": {
+  "level": "key",
+  "doc": "https://help.dropbox.com/account-access/enable-2-factor-authentication",
+  "notes": "Hardware 2FA requires also enabling Software or SMS 2FA as a back-up."
+ },
+ "drs.ct.gov": {
+  "level": "key",
+  "doc": "https://portal.ct.gov/drs/myconnect/myconnect-2/faq",
+  "notes": ""
+ },
+ "duke.edu": {
+  "level": "otp",
+  "doc": "https://idms-mfa.oit.duke.edu/mfa/help",
+  "notes": ""
+ },
+ "dynadot.com": {
+  "level": "key",
+  "doc": "https://www.dynadot.com/community/help/question/2-step-verification",
+  "notes": ""
+ },
+ "easycruit.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "ebay.at": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ebay.be": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ebay.ca": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ebay.ch": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ebay.cn": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ebay.co.jp": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ebay.co.uk": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ebay.com": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ebay.com.au": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ebay.com.hk": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ebay.com.my": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ebay.com.sg": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ebay.com.tw": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ebay.de": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ebay.es": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ebay.fr": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ebay.ie": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ebay.in": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ebay.it": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ebay.nl": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ebay.ph": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ebay.pl": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "ee.co.uk": {
+  "level": "passkey",
+  "doc": "https://ee.co.uk/help/profile/registration-setup/about-passkeys",
+  "notes": "Adding a passkey disables password sign-in. If the passkey is unavailable, EE sends one-time codes to both the account email and mobile number."
+ },
+ "epayslips.co.uk": {
+  "level": "key",
+  "doc": "",
+  "notes": ""
+ },
+ "eqbank.ca": {
+  "level": "passkey",
+  "doc": "https://www.eqbank.ca/education-centre/passkeys",
+  "notes": "Passkey sign-in is available only in the EQ Bank mobile app on iOS and Android."
+ },
+ "erau.edu": {
+  "level": "key",
+  "doc": "",
+  "notes": ""
+ },
+ "facebook.com": {
+  "level": "key",
+  "doc": "https://www.facebook.com/help/148233965247823",
+  "notes": ""
+ },
+ "fastmail.com": {
+  "level": "key",
+  "doc": "https://www.fastmail.com/help/account/2fa.html",
+  "notes": "Setup requires SMS verification."
+ },
+ "fi.google.com": {
+  "level": "key",
+  "doc": "https://safety.google/authentication/",
+  "notes": ""
+ },
+ "fiber.google.com": {
+  "level": "key",
+  "doc": "https://safety.google/authentication/",
+  "notes": ""
+ },
+ "fidelity.com": {
+  "level": "passkey",
+  "doc": "https://www.fidelity.com/security/extra-security-login",
+  "notes": ""
+ },
+ "files.com": {
+  "level": "key",
+  "doc": "https://www.files.com/docs/features/twofactor-authentication-2fa",
+  "notes": ""
+ },
+ "fit.google.com": {
+  "level": "key",
+  "doc": "https://safety.google/authentication/",
+  "notes": ""
+ },
+ "fitbit.com": {
+  "level": "key",
+  "doc": "https://safety.google/authentication/",
+  "notes": ""
+ },
+ "fragdenstaat.de": {
+  "level": "key",
+  "doc": "https://fragdenstaat.de/hilfe/ihr-konto-verwalten/zwei-faktor-login/",
+  "notes": ""
+ },
+ "fusionauth.io": {
+  "level": "passkey",
+  "doc": "https://fusionauth.io/docs/lifecycle/manage-users/account-management/add-webauthn",
+  "notes": "Requires Essentials or Enterprise plan"
+ },
+ "gandi.net": {
+  "level": "key",
+  "doc": "https://docs.gandi.net/en/account_management/security/",
+  "notes": ""
+ },
+ "gatech.edu": {
+  "level": "key",
+  "doc": "https://oit.gatech.edu/two-factor-authentication",
+  "notes": ""
+ },
+ "geforce.com": {
+  "level": "key",
+  "doc": "https://login.nvgs.nvidia.com/v1/help/nfactor",
+  "notes": ""
+ },
+ "gemini.com": {
+  "level": "key",
+  "doc": "https://support.gemini.com/hc/en-us/articles/204732985",
+  "notes": ""
+ },
+ "georgetown.edu": {
+  "level": "key",
+  "doc": "https://uis.georgetown.edu/security/duo/",
+  "notes": ""
+ },
+ "getdropbox.com": {
+  "level": "key",
+  "doc": "https://help.dropbox.com/account-access/enable-2-factor-authentication",
+  "notes": "Hardware 2FA requires also enabling Software or SMS 2FA as a back-up."
+ },
+ "github.com": {
+  "level": "key",
+  "doc": "https://docs.github.com/en/github/authenticating-to-github/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication",
+  "notes": "Hardware tokens must have a backup method, either SMS or software token."
+ },
+ "gitlab.com": {
+  "level": "key",
+  "doc": "https://docs.gitlab.com/user/profile/account/two_factor_authentication/",
+  "notes": ""
+ },
+ "gmail.com": {
+  "level": "key",
+  "doc": "https://safety.google/authentication/",
+  "notes": ""
+ },
+ "gmarket.co.kr": {
+  "level": "passkey",
+  "doc": "https://www.ebay.com/help/account/signing-account/signing-account?id=4189#section2",
+  "notes": "Cannot register multiple passkeys."
+ },
+ "gmu.edu": {
+  "level": "otp",
+  "doc": "https://its.gmu.edu/knowledge-base/list-of-2fa-authentication-options/",
+  "notes": ""
+ },
+ "godaddy.com": {
+  "level": "key",
+  "doc": "https://www.godaddy.com/help/enable-two-step-verification-7502",
+  "notes": "If hardware 2FA enabled, customer support by phone requires enabling back-up method."
+ },
+ "googlemail.com": {
+  "level": "key",
+  "doc": "https://safety.google/authentication/",
+  "notes": ""
+ },
+ "goteleport.com": {
+  "level": "key",
+  "doc": "https://goteleport.com/docs/access-controls/guides/webauthn/",
+  "notes": ""
+ },
+ "gov.uk": {
+  "level": "passkey",
+  "doc": "https://www.gov.uk/guidance/using-a-passkey-to-sign-in-to-govuk-one-login",
+  "notes": ""
+ },
+ "grab.com": {
+  "level": "passkey",
+  "doc": "https://engineering.grab.com/embracing-passwordless-authentication-with-passkey",
+  "notes": ""
+ },
+ "groupme.com": {
+  "level": "passkey",
+  "doc": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-passwordless",
+  "notes": ""
+ },
+ "hackerone.com": {
+  "level": "key",
+  "doc": "https://docs.hackerone.com/en/articles/8410217-two-factor-authentication",
+  "notes": ""
+ },
+ "harvard.edu": {
+  "level": "key",
+  "doc": "https://huit.harvard.edu/twostep",
+  "notes": ""
+ },
+ "hcaptcha.com": {
+  "level": "key",
+  "doc": "",
+  "notes": ""
+ },
+ "headway.co": {
+  "level": "key",
+  "doc": "https://help.headway.co/hc/articles/4428388155028#h_01J6CN885B50GFFC3QCXY51QT7",
+  "notes": ""
+ },
+ "healthapp.google": {
+  "level": "key",
+  "doc": "https://safety.google/authentication/",
+  "notes": ""
+ },
+ "heroku.com": {
+  "level": "key",
+  "doc": "https://devcenter.heroku.com/articles/multi-factor-authentication",
+  "notes": ""
+ },
+ "hetzner.com": {
+  "level": "otp",
+  "doc": "https://docs.hetzner.com/accounts-panel/accounts/two-factor-authentication/",
+  "notes": ""
+ },
+ "hewlettpackardenterprise.com": {
+  "level": "key",
+  "doc": "https://support.hpe.com/hpesc/public/docDisplay?docId=sd00002926en_us&page=GUID-78722BEA-6517-4C6E-96F3-92E9D81903E2.html",
+  "notes": ""
+ },
+ "hey.com": {
+  "level": "key",
+  "doc": "https://hey.com/security/",
+  "notes": ""
+ },
+ "hmc.edu": {
+  "level": "key",
+  "doc": "https://www.hmc.edu/cis/duo-two-factor-authentication/",
+  "notes": ""
+ },
+ "homedepot.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "hotmail.com": {
+  "level": "passkey",
+  "doc": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-passwordless",
+  "notes": ""
+ },
+ "hpe.com": {
+  "level": "key",
+  "doc": "https://support.hpe.com/hpesc/public/docDisplay?docId=sd00002926en_us&page=GUID-78722BEA-6517-4C6E-96F3-92E9D81903E2.html",
+  "notes": ""
+ },
+ "hyatt.com": {
+  "level": "passkey",
+  "doc": "https://www.hyatt.com/member/passkey/what-is-passkey",
+  "notes": ""
+ },
+ "hypixel.net": {
+  "level": "key",
+  "doc": "https://support.hypixel.net/hc/en-us/articles/360019538060",
+  "notes": "In-game 2FA is limited to Hypixel staff and players with the [YOUTUBE] rank; website 2FA is available to anyone."
+ },
+ "hytale.com": {
+  "level": "key",
+  "doc": "https://support.hytale.com/hc/articles/44212029550491",
+  "notes": ""
+ },
+ "hytale.net": {
+  "level": "key",
+  "doc": "https://support.hytale.com/hc/articles/44212029550491",
+  "notes": ""
+ },
+ "icedrive.net": {
+  "level": "key",
+  "doc": "https://twitter.com/icedrivecloud/status/1412044506447364097",
+  "notes": ""
+ },
+ "icloud.com": {
+  "level": "key",
+  "doc": "https://support.apple.com/en-us/HT204915",
+  "notes": "U2F requires a minimum of two security keys to be registered."
+ },
+ "id.atlassian.com": {
+  "level": "key",
+  "doc": "https://support.atlassian.com/atlassian-account/docs/manage-two-step-verification-for-your-atlassian-account/",
+  "notes": ""
+ },
+ "id.me": {
+  "level": "key",
+  "doc": "https://help.id.me/hc/en-us/articles/360018113053",
+  "notes": ""
+ },
+ "ing.pl": {
+  "level": "key",
+  "doc": "https://www.ing.pl/indywidualni/bankowosc-internetowa/bezpieczenstwo/klucze-zabezpieczen-u2f",
+  "notes": "The first U2F key requires confirmation at a bank branch."
+ },
+ "instacart.com": {
+  "level": "passkey",
+  "doc": "https://www.instacart.com/company/shopper-community/new-features-to-make-your-experience-seamless/",
+  "notes": ""
+ },
+ "ipko.pl": {
+  "level": "key",
+  "doc": "https://iko.pkobp.pl/funkcje/mobilna-autoryzacja/",
+  "notes": "You can only register one U2F security key to your bank account"
+ },
+ "irs.gov": {
+  "level": "key",
+  "doc": "https://www.irs.gov/privacy-disclosure/secure-access-how-to-register-for-certain-online-self-help-tools",
+  "notes": ""
+ },
+ "islonline.com": {
+  "level": "key",
+  "doc": "https://help.islonline.com/35746/286527",
+  "notes": ""
+ },
+ "joinmastodon.org": {
+  "level": "key",
+  "doc": "https://github.com/McKael/mastodon-documentation/blob/master/Using-Mastodon/2FA.md",
+  "notes": "TOTP must be enabled to use a hardware token."
+ },
+ "jumpcloud.com": {
+  "level": "key",
+  "doc": "https://jumpcloud.com/support/set-up-authenticator-app-for-user-account",
+  "notes": ""
+ },
+ "kayak.co.in": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "kayak.co.jp": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "kayak.co.uk": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "kayak.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "kayak.com.au": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "kayak.com.mx": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "kayak.de": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "kayak.es": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "kayak.fr": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "kayak.ie": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "kayak.it": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "kayak.nl": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "kayak.no": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "kayak.ru": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "kayak.se": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "kayak.sg": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "keepersecurity.com": {
+  "level": "key",
+  "doc": "https://www.keepersecurity.com/security#twoFactor",
+  "notes": ""
+ },
+ "kenwoodworld.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "kit.edu": {
+  "level": "otp",
+  "doc": "https://www.scc.kit.edu/dienste/2fa.php",
+  "notes": ""
+ },
+ "klarna.com": {
+  "level": "passkey",
+  "doc": "https://www.klarna.com/help/account-and-settings/how-do-i-log-in/",
+  "notes": ""
+ },
+ "koofr.eu": {
+  "level": "key",
+  "doc": "https://koofr.eu/help/two-factor-authentication/does-koofr-offer-two-factor-authentication/",
+  "notes": ""
+ },
+ "kraken.com": {
+  "level": "key",
+  "doc": "https://support.kraken.com/hc/en-us/articles/360000426923",
+  "notes": ""
+ },
+ "lastpass.com": {
+  "level": "key",
+  "doc": "https://support.logmeininc.com/lastpass/help/enable-multifactor-authentication-lp010002",
+  "notes": "Availability of 2FA options depends on your account type. U2F is available through Duo integration on all plans. Yubico OTP is only available on paid plans."
+ },
+ "leetcode.cn": {
+  "level": "key",
+  "doc": "",
+  "notes": ""
+ },
+ "leetcode.com": {
+  "level": "key",
+  "doc": "",
+  "notes": ""
+ },
+ "link.com": {
+  "level": "passkey",
+  "doc": "https://support.link.com/questions/passkeys-on-link",
+  "notes": ""
+ },
+ "linkedin.com": {
+  "level": "passkey",
+  "doc": "https://www.linkedin.com/help/linkedin/answer/a1621596",
+  "notes": ""
+ },
+ "lnk.bio": {
+  "level": "passkey",
+  "doc": "https://lnk.bio/linkin/log-in-with-passkeys-to-lnkbio",
+  "notes": ""
+ },
+ "logi.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "login.gov": {
+  "level": "key",
+  "doc": "https://www.login.gov/help/get-started/authentication-methods/",
+  "notes": ""
+ },
+ "login.microsoftonline.com": {
+  "level": "passkey",
+  "doc": "https://support.microsoft.com/en-us/account-billing/how-to-use-two-step-verification-with-your-microsoft-account-c7910146-672f-01e9-50a0-93b4585e7eb4",
+  "notes": ""
+ },
+ "login.nvgs.nvidia.com": {
+  "level": "key",
+  "doc": "https://login.nvgs.nvidia.com/v1/help/nfactor",
+  "notes": ""
+ },
+ "logitech.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "lowes.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "m365.cloud.microsoft": {
+  "level": "passkey",
+  "doc": "https://support.microsoft.com/en-us/account-billing/how-to-use-two-step-verification-with-your-microsoft-account-c7910146-672f-01e9-50a0-93b4585e7eb4",
+  "notes": ""
+ },
+ "mail.aol.com": {
+  "level": "key",
+  "doc": "https://help.aol.com/articles/2-step-verification-stronger-than-your-password-alone",
+  "notes": ""
+ },
+ "mail.de": {
+  "level": "key",
+  "doc": "https://mail.de/hilfe/u2f-authenticator",
+  "notes": ""
+ },
+ "mail.google.com": {
+  "level": "key",
+  "doc": "https://safety.google/authentication/",
+  "notes": ""
+ },
+ "mail.ru": {
+  "level": "key",
+  "doc": "https://help.mail.ru/mail/settings/2fa",
+  "notes": ""
+ },
+ "mail.sapo.pt": {
+  "level": "key",
+  "doc": "https://ajuda.sapo.pt/id-67553",
+  "notes": ""
+ },
+ "mailbox.org": {
+  "level": "otp",
+  "doc": "https://kb.mailbox.org/de/privat/sicherheit-privatsphaere/die-zwei-faktor-authentifizierung-einrichten/",
+  "notes": ""
+ },
+ "mangadex.org": {
+  "level": "key",
+  "doc": "",
+  "notes": ""
+ },
+ "marks.com": {
+  "level": "passkey",
+  "doc": "https://triangle.canadiantire.ca/en/my-account/account-settings/passkey.html",
+  "notes": ""
+ },
+ "mastodon.social": {
+  "level": "key",
+  "doc": "https://github.com/McKael/mastodon-documentation/blob/master/Using-Mastodon/2FA.md",
+  "notes": "TOTP must be enabled to use a hardware token."
+ },
+ "mbna.com": {
+  "level": "key",
+  "doc": "https://www.bankofamerica.com/security-center/online-banking/",
+  "notes": "Mobile apps only use SMS 2FA"
+ },
+ "meet.google.com": {
+  "level": "key",
+  "doc": "https://safety.google/authentication/",
+  "notes": ""
+ },
+ "mercury.com": {
+  "level": "key",
+  "doc": "https://help.mercury.com/t/m1h3d07",
+  "notes": ""
+ },
+ "merrilledge.com": {
+  "level": "key",
+  "doc": "https://www.ml.com/privacy-and-security-center/usb-security-key.html",
+  "notes": ""
+ },
+ "messenger.com": {
+  "level": "key",
+  "doc": "https://www.facebook.com/help/148233965247823",
+  "notes": ""
+ },
+ "miamioh.edu": {
+  "level": "key",
+  "doc": "https://www.miamioh.edu/it-services/special-groups/info-security/duo/",
+  "notes": ""
+ },
+ "microsoft365.com": {
+  "level": "passkey",
+  "doc": "https://support.microsoft.com/en-us/account-billing/how-to-use-two-step-verification-with-your-microsoft-account-c7910146-672f-01e9-50a0-93b4585e7eb4",
+  "notes": ""
+ },
+ "migros.ch": {
+  "level": "passkey",
+  "doc": "https://account.migros.ch/help#faqPasskeyPrio",
+  "notes": ""
+ },
+ "minecraft.net": {
+  "level": "passkey",
+  "doc": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-passwordless",
+  "notes": ""
+ },
+ "mines.edu": {
+  "level": "key",
+  "doc": "https://its.mines.edu/mfa/",
+  "notes": ""
+ },
+ "mixpanel.com": {
+  "level": "passkey",
+  "doc": "https://docs.mixpanel.com/docs/access-security/login-methods#passkey-login",
+  "notes": ""
+ },
+ "ml.com": {
+  "level": "key",
+  "doc": "https://www.ml.com/privacy-and-security-center/usb-security-key.html",
+  "notes": ""
+ },
+ "mojang.com": {
+  "level": "passkey",
+  "doc": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-passwordless",
+  "notes": ""
+ },
+ "monash.edu": {
+  "level": "key",
+  "doc": "https://www.monash.edu/esolutions/accounts-passwords/multi-factor-authentication",
+  "notes": ""
+ },
+ "monash.edu.my": {
+  "level": "key",
+  "doc": "https://www.monash.edu/esolutions/accounts-passwords/multi-factor-authentication",
+  "notes": ""
+ },
+ "mongodb.com": {
+  "level": "key",
+  "doc": "https://docs.atlas.mongodb.com/security-multi-factor-authentication/",
+  "notes": ""
+ },
+ "morganstanley.com": {
+  "level": "key",
+  "doc": "https://www.morganstanley.com/what-we-do/wealth-management/online-security/authentication",
+  "notes": ""
+ },
+ "msu.edu": {
+  "level": "key",
+  "doc": "https://secureit.msu.edu/multi-factor/index.html",
+  "notes": ""
+ },
+ "mulesoft.com": {
+  "level": "key",
+  "doc": "https://docs.mulesoft.com/access-management/multi-factor-authentication",
+  "notes": ""
+ },
+ "muni.cz": {
+  "level": "key",
+  "doc": "https://it.muni.cz/en/services/muni-unified-login/multi-factor-authentication",
+  "notes": ""
+ },
+ "my.gov.au": {
+  "level": "passkey",
+  "doc": "https://my.gov.au/en/about/help/mygov-website/sign-in-to-mygov/use-passkeys",
+  "notes": ""
+ },
+ "myfritz.net": {
+  "level": "key",
+  "doc": "https://en.avm.de/myfritz/faqs/security-tips-for-using-myfritz/",
+  "notes": ""
+ },
+ "mymerrill.com": {
+  "level": "key",
+  "doc": "https://www.ml.com/privacy-and-security-center/usb-security-key.html",
+  "notes": ""
+ },
+ "namecheap.com": {
+  "level": "key",
+  "doc": "https://www.namecheap.com/security/2fa-two-factor-authentication/",
+  "notes": "Only one 2FA method can be active at any given time"
+ },
+ "ncsu.edu": {
+  "level": "key",
+  "doc": "https://oit.ncsu.edu/it-security/2fa/",
+  "notes": ""
+ },
+ "nd.edu": {
+  "level": "key",
+  "doc": "https://nd.service-now.com/nd_portal?id=kb_article_view&sysparm_article=KB0017218",
+  "notes": ""
+ },
+ "nest.com": {
+  "level": "key",
+  "doc": "https://support.google.com/googlenest/answer/9295081",
+  "notes": "Non-migrated accounts only have SMS & Email 2FA available."
+ },
+ "nest.google.com": {
+  "level": "key",
+  "doc": "https://support.google.com/googlenest/answer/9295081",
+  "notes": "Non-migrated accounts only have SMS & Email 2FA available."
+ },
+ "nhs.uk": {
+  "level": "passkey",
+  "doc": "https://help.login.nhs.uk/manage/passkeys/",
+  "notes": ""
+ },
+ "nicehash.com": {
+  "level": "otp",
+  "doc": "https://www.nicehash.com/support/general-help/security/how-to-setup-2fa-security",
+  "notes": ""
+ },
+ "nordaccount.com": {
+  "level": "key",
+  "doc": "https://support.nordvpn.com/hc/articles/19442299167889",
+  "notes": ""
+ },
+ "nordlocker.com": {
+  "level": "key",
+  "doc": "https://support.nordvpn.com/hc/articles/19442299167889",
+  "notes": ""
+ },
+ "nordpass.com": {
+  "level": "key",
+  "doc": "https://support.nordpass.com/hc/articles/360002770497",
+  "notes": ""
+ },
+ "nordvpn.com": {
+  "level": "key",
+  "doc": "https://support.nordvpn.com/hc/articles/19442299167889",
+  "notes": ""
+ },
+ "norton.com": {
+  "level": "key",
+  "doc": "https://support.norton.com/sp/en/us/home/current/solutions/v100023155_NortonM_Retail_1_en_us",
+  "notes": ""
+ },
+ "notion.so": {
+  "level": "passkey",
+  "doc": "https://www.notion.com/help/passkeys",
+  "notes": ""
+ },
+ "novanode.win": {
+  "level": "key",
+  "doc": "https://docs.vaultcord.com/misc/multi-factor-authentication",
+  "notes": ""
+ },
+ "npmjs.com": {
+  "level": "key",
+  "doc": "https://docs.npmjs.com/configuring-two-factor-authentication",
+  "notes": ""
+ },
+ "nuget.org": {
+  "level": "key",
+  "doc": "https://azure.microsoft.com/en-us/documentation/articles/multi-factor-authentication/",
+  "notes": ""
+ },
+ "nulab.com": {
+  "level": "key",
+  "doc": "https://support.nulab.com/hc/en-us/articles/7732936736537",
+  "notes": ""
+ },
+ "nvidia.com": {
+  "level": "key",
+  "doc": "https://login.nvgs.nvidia.com/v1/help/nfactor",
+  "notes": ""
+ },
+ "nyu.edu": {
+  "level": "key",
+  "doc": "https://www.nyu.edu/life/information-technology/accounts-and-access/access/mfa.html",
+  "notes": ""
+ },
+ "o2.co.uk": {
+  "level": "passkey",
+  "doc": "https://www.virginmedia.com/help/account/what-is-device-authentication",
+  "notes": ""
+ },
+ "o2.pl": {
+  "level": "key",
+  "doc": "https://pomoc.o2.pl/1login/jak-wlaczyc-i-wylaczyc-logowanie-dwustopniowe",
+  "notes": ""
+ },
+ "office.com": {
+  "level": "passkey",
+  "doc": "https://support.microsoft.com/en-us/account-billing/how-to-use-two-step-verification-with-your-microsoft-account-c7910146-672f-01e9-50a0-93b4585e7eb4",
+  "notes": ""
+ },
+ "office.microsoft.com": {
+  "level": "passkey",
+  "doc": "https://support.microsoft.com/en-us/account-billing/how-to-use-two-step-verification-with-your-microsoft-account-c7910146-672f-01e9-50a0-93b4585e7eb4",
+  "notes": ""
+ },
+ "office365.com": {
+  "level": "passkey",
+  "doc": "https://support.microsoft.com/en-us/account-billing/how-to-use-two-step-verification-with-your-microsoft-account-c7910146-672f-01e9-50a0-93b4585e7eb4",
+  "notes": ""
+ },
+ "okta.com": {
+  "level": "key",
+  "doc": "https://help.okta.com/en-us/content/topics/security/mfa/mfa-factors.htm",
+  "notes": ""
+ },
+ "okx.com": {
+  "level": "passkey",
+  "doc": "https://www.okx.com/help/how-do-i-create-passkeys-web",
+  "notes": ""
+ },
+ "onedrive.live.com": {
+  "level": "passkey",
+  "doc": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-passwordless",
+  "notes": ""
+ },
+ "onelog.ch": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "onelogin.com": {
+  "level": "key",
+  "doc": "https://support.onelogin.com/kb/4266569",
+  "notes": ""
+ },
+ "onet.pl": {
+  "level": "key",
+  "doc": "https://pomoc.poczta.onet.pl/baza-wiedzy/czym-jest-weryfikacja-dwuetapowa/",
+  "notes": ""
+ },
+ "openai.com": {
+  "level": "passkey",
+  "doc": "https://help.openai.com/articles/20001039",
+  "notes": ""
+ },
+ "opencollective.com": {
+  "level": "key",
+  "doc": "https://docs.opencollective.com/help/product/two-factor-authentication",
+  "notes": ""
+ },
+ "oraclecloud.com": {
+  "level": "key",
+  "doc": "https://docs.oracle.com/en/cloud/paas/identity-cloud/uaids/configure-authentication-factors.html",
+  "notes": ""
+ },
+ "oregonstate.edu": {
+  "level": "key",
+  "doc": "https://oregonstate.teamdynamix.com/TDClient/1935/Portal/KB/?CategoryID=8235",
+  "notes": ""
+ },
+ "osu.edu": {
+  "level": "key",
+  "doc": "https://buckeyepass.osu.edu/",
+  "notes": ""
+ },
+ "otago.ac.nz": {
+  "level": "key",
+  "doc": "https://otago.custhelp.com/app/answers/detail/a_id/3073",
+  "notes": "U2F is available to staff only"
+ },
+ "outlook.com": {
+  "level": "passkey",
+  "doc": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-passwordless",
+  "notes": ""
+ },
+ "outlook.live.com": {
+  "level": "passkey",
+  "doc": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-passwordless",
+  "notes": ""
+ },
+ "ovh.com": {
+  "level": "key",
+  "doc": "https://docs.ovh.com/gb/en/customer/secure-account-with-2FA/",
+  "notes": ""
+ },
+ "partycity.ca": {
+  "level": "passkey",
+  "doc": "https://triangle.canadiantire.ca/en/my-account/account-settings/passkey.html",
+  "notes": ""
+ },
+ "passpack.com": {
+  "level": "otp",
+  "doc": "https://passpack.com/support/getting-started/two-factor-authentication/",
+  "notes": ""
+ },
+ "pay.google.com": {
+  "level": "key",
+  "doc": "https://safety.google/authentication/",
+  "notes": ""
+ },
+ "payfit.com": {
+  "level": "passkey",
+  "doc": "https://support.payfit.com/en/articles/73141#h_ac4cfb3047",
+  "notes": "TOTP or SMS must be used to set up passkeys."
+ },
+ "paypal-search.com": {
+  "level": "key",
+  "doc": "https://www.paypal.com/us/cshelp/article/help167",
+  "notes": "2FA can only be setup on the website. A backup 2FA method is needed to setup security key. SMS method cannot be disabled."
+ },
+ "paypal.com": {
+  "level": "key",
+  "doc": "https://www.paypal.com/us/cshelp/article/help167",
+  "notes": "2FA can only be setup on the website. A backup 2FA method is needed to setup security key. SMS method cannot be disabled."
+ },
+ "penfed.org": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "perimeter81.com": {
+  "level": "key",
+  "doc": "https://support.perimeter81.com/docs/two-factor-authentication",
+  "notes": "Hardware 2FA is only available via Duo."
+ },
+ "pharmacy2u.co.uk": {
+  "level": "key",
+  "doc": "",
+  "notes": ""
+ },
+ "pixiv.net": {
+  "level": "passkey",
+  "doc": "https://www.pixiv.help/hc/articles/32291223415449",
+  "notes": ""
+ },
+ "pkobp.pl": {
+  "level": "key",
+  "doc": "https://iko.pkobp.pl/funkcje/mobilna-autoryzacja/",
+  "notes": "You can only register one U2F security key to your bank account"
+ },
+ "play.eslgaming.com": {
+  "level": "key",
+  "doc": "",
+  "notes": ""
+ },
+ "play.google.com": {
+  "level": "key",
+  "doc": "https://safety.google/authentication/",
+  "notes": ""
+ },
+ "playstation.com": {
+  "level": "passkey",
+  "doc": "https://www.playstation.com/passkey/",
+  "notes": ""
+ },
+ "pm.me": {
+  "level": "key",
+  "doc": "https://proton.me/support/two-factor-authentication-2fa",
+  "notes": "TOTP must be enabled to use a hardware token."
+ },
+ "pobox.com": {
+  "level": "otp",
+  "doc": "https://www.pobox.help/hc/en-us/sections/1500000033741",
+  "notes": ""
+ },
+ "porkbun.com": {
+  "level": "key",
+  "doc": "https://kb.porkbun.com/article/19--",
+  "notes": ""
+ },
+ "posteo.de": {
+  "level": "passkey",
+  "doc": "https://posteo.de/hilfe/passkey-erstellen-und-benutzen",
+  "notes": ""
+ },
+ "premisehealth.com": {
+  "level": "passkey",
+  "doc": "https://www.mypremisehealth.com/MyChart/Authentication/Login?mode=stdfile&option=faq#Technical_2",
+  "notes": ""
+ },
+ "probit.com": {
+  "level": "key",
+  "doc": "https://www.probit.com/en-us/hc/360018127111",
+  "notes": ""
+ },
+ "proton.me": {
+  "level": "key",
+  "doc": "https://proton.me/support/two-factor-authentication-2fa",
+  "notes": "TOTP must be enabled to use a hardware token."
+ },
+ "protonmail.com": {
+  "level": "key",
+  "doc": "https://proton.me/support/two-factor-authentication-2fa",
+  "notes": "TOTP must be enabled to use a hardware token."
+ },
+ "protonvpn.com": {
+  "level": "key",
+  "doc": "https://proton.me/support/two-factor-authentication-2fa",
+  "notes": "TOTP must be enabled to use a hardware token."
+ },
+ "psu.edu": {
+  "level": "key",
+  "doc": "https://get2fa.psu.edu/",
+  "notes": ""
+ },
+ "publishers.basicattentiontoken.org": {
+  "level": "key",
+  "doc": "https://support.brave.com/hc/en-us/articles/360021649491",
+  "notes": ""
+ },
+ "pypi.org": {
+  "level": "key",
+  "doc": "https://pypi.org/help/#twofa",
+  "notes": ""
+ },
+ "qantas.com": {
+  "level": "passkey",
+  "doc": "https://www.qantas.com/au/en/frequent-flyer/member-account-security.html#passkeys-frequently-asked-questions",
+  "notes": ""
+ },
+ "reddit.com": {
+  "level": "passkey",
+  "doc": "https://support.reddithelp.com/hc/articles/49063461551252",
+  "notes": ""
+ },
+ "registro.br": {
+  "level": "key",
+  "doc": "https://registro.br/ajuda/gerenciamento-de-conta/token/",
+  "notes": ""
+ },
+ "report-uri.com": {
+  "level": "key",
+  "doc": "https://docs.report-uri.com/help/twofa/",
+  "notes": ""
+ },
+ "revolut.com": {
+  "level": "passkey",
+  "doc": "https://help.revolut.com/help/profile-and-plan/log-in-issues/what-are-passkeys/",
+  "notes": ""
+ },
+ "robinhood.com": {
+  "level": "passkey",
+  "doc": "https://robinhood.com/us/en/support/articles/passkeys/",
+  "notes": ""
+ },
+ "roblox.com": {
+  "level": "key",
+  "doc": "https://en.help.roblox.com/hc/en-us/articles/212459863",
+  "notes": "U2F requires TOTP to be setup. U2F is currently only supported in web browsers."
+ },
+ "salesforce.com": {
+  "level": "key",
+  "doc": "https://developer.salesforce.com/docs/atlas.en-us.securityImplGuide.meta/securityImplGuide/add_time-based_token.htm",
+  "notes": ""
+ },
+ "samsung.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "sans.org": {
+  "level": "key",
+  "doc": "",
+  "notes": ""
+ },
+ "schwab.com": {
+  "level": "passkey",
+  "doc": "https://www.schwab.com/schwabsafe/keepingsafe",
+  "notes": ""
+ },
+ "scu.edu": {
+  "level": "key",
+  "doc": "https://scu.edu/technology/get-connected/duo/learn-more-about-2fa/",
+  "notes": ""
+ },
+ "sentry.io": {
+  "level": "key",
+  "doc": "https://blog.sentry.io/2016/06/22/introducing-2fa",
+  "notes": ""
+ },
+ "server.nitrado.net": {
+  "level": "key",
+  "doc": "https://server.nitrado.net/en-US/guides/two-factor-authentication-en",
+  "notes": ""
+ },
+ "shadow.tech": {
+  "level": "key",
+  "doc": "https://support.shadow.tech/hc/en-us/articles/8741331563676",
+  "notes": ""
+ },
+ "shop.app": {
+  "level": "passkey",
+  "doc": "https://help.shop.app/en/shop/shop-pay-settings/security/passkeys",
+  "notes": ""
+ },
+ "shopify.com": {
+  "level": "key",
+  "doc": "https://help.shopify.com/manual/your-account/account-security/two-step-authentication",
+  "notes": "U2F requires using a Shopify ID. U2F can't be used on the Shopify mobile app, the Shopify POS app, or the Shopify Inbox app."
+ },
+ "shu.edu": {
+  "level": "key",
+  "doc": "https://tech-shu-edu.refined.site/space/PUBLICKBA/2096431118/Guide%20to%20Enrolling%20a%20Device%20in%20Duo",
+  "notes": ""
+ },
+ "simplelogin.io": {
+  "level": "key",
+  "doc": "",
+  "notes": ""
+ },
+ "singlekey-id.com": {
+  "level": "passkey",
+  "doc": "https://singlekey-id.com/en-gb/frequently-asked-questions#passkeys",
+  "notes": ""
+ },
+ "skype.com": {
+  "level": "passkey",
+  "doc": "https://learn.microsoft.com/entra/identity/authentication/concept-authentication-passwordless",
+  "notes": ""
+ },
+ "snapchat.com": {
+  "level": "passkey",
+  "doc": "https://help.snapchat.com/hc/articles/27317385968532",
+  "notes": ""
+ },
+ "sonyentertainmentnetwork.com": {
+  "level": "passkey",
+  "doc": "https://www.playstation.com/passkey/",
+  "notes": ""
+ },
+ "spaceship.com": {
+  "level": "key",
+  "doc": "",
+  "notes": ""
+ },
+ "sportchek.ca": {
+  "level": "passkey",
+  "doc": "https://triangle.canadiantire.ca/en/my-account/account-settings/passkey.html",
+  "notes": ""
+ },
+ "squareup.com": {
+  "level": "passkey",
+  "doc": "https://squareup.com/help/article/8460",
+  "notes": ""
+ },
+ "standardnotes.com": {
+  "level": "key",
+  "doc": "https://standardnotes.com/help/25",
+  "notes": "Professional Subscription required to use hardware security key."
+ },
+ "stanford.edu": {
+  "level": "key",
+  "doc": "https://uit.stanford.edu/service/webauth/twostep",
+  "notes": ""
+ },
+ "status.io": {
+  "level": "otp",
+  "doc": "https://kb.status.io/security/yubikey/",
+  "notes": ""
+ },
+ "stripe.com": {
+  "level": "key",
+  "doc": "https://support.stripe.com/questions/enable-two-step-authentication",
+  "notes": ""
+ },
+ "sydney.edu.au": {
+  "level": "key",
+  "doc": "https://www.sydney.edu.au/students/log-in-to-university-systems.html",
+  "notes": ""
+ },
+ "synology.com": {
+  "level": "key",
+  "doc": "https://kb.synology.com/en-us/DSM/help/DSM/SecureSignIn/2factor_authentication",
+  "notes": ""
+ },
+ "tailscale.com": {
+  "level": "passkey",
+  "doc": "https://tailscale.com/kb/1269",
+  "notes": ""
+ },
+ "talkdesk.com": {
+  "level": "key",
+  "doc": "https://support.talkdesk.com/hc/en-us/articles/360015179592",
+  "notes": ""
+ },
+ "tamu.edu": {
+  "level": "key",
+  "doc": "https://it.tamu.edu/duo/",
+  "notes": ""
+ },
+ "target.com": {
+  "level": "passkey",
+  "doc": "https://help.target.com/help/TargetGuestHelpArticleDetail?articleId=ka95d0000008R16AAE",
+  "notes": ""
+ },
+ "teams.live.com": {
+  "level": "passkey",
+  "doc": "https://learn.microsoft.com/entra/identity/authentication/concept-authentication-passwordless",
+  "notes": ""
+ },
+ "telegram.org": {
+  "level": "passkey",
+  "doc": "https://telegram.org/faq/#q-what-is-a-passkey",
+  "notes": ""
+ },
+ "telstra.com": {
+  "level": "passkey",
+  "doc": "https://www.telstra.com.au/support/account-payment/set-up-and-manage-a-passkey",
+  "notes": ""
+ },
+ "telstra.com.au": {
+  "level": "passkey",
+  "doc": "https://www.telstra.com.au/support/account-payment/set-up-and-manage-a-passkey",
+  "notes": ""
+ },
+ "ticketmaster.com": {
+  "level": "passkey",
+  "doc": "https://help.ticketmaster.com/hc/articles/37580664256145",
+  "notes": ""
+ },
+ "tiktok.com": {
+  "level": "passkey",
+  "doc": "https://support.tiktok.com/en/log-in-troubleshoot/log-in/log-in-with-a-passkey",
+  "notes": ""
+ },
+ "tilaa.com": {
+  "level": "otp",
+  "doc": "https://support.tilaa.com/hc/en-us/articles/360020167352",
+  "notes": ""
+ },
+ "to-do.office.com": {
+  "level": "passkey",
+  "doc": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-passwordless",
+  "notes": ""
+ },
+ "toggl.com": {
+  "level": "passkey",
+  "doc": "https://support.toggl.com/how-to-set-up-and-log-in-with-a-passkey",
+  "notes": ""
+ },
+ "torontomu.ca": {
+  "level": "key",
+  "doc": "https://www.torontomu.ca/ccs/services/ITSecurity/protecting-your-identity/two-factor-authentication/",
+  "notes": ""
+ },
+ "transferwise.com": {
+  "level": "passkey",
+  "doc": "https://wise.com/help/articles/4OTG2Z93XXyaurUviZRg5O/",
+  "notes": ""
+ },
+ "triangle.com": {
+  "level": "passkey",
+  "doc": "https://triangle.canadiantire.ca/en/my-account/account-settings/passkey.html",
+  "notes": ""
+ },
+ "tu-darmstadt.de": {
+  "level": "key",
+  "doc": "https://www.hrz.tu-darmstadt.de/tuid-2fa",
+  "notes": "Only protects services that use the Identity Provider"
+ },
+ "tuta.com": {
+  "level": "key",
+  "doc": "https://tuta.com/support/#2fa",
+  "notes": ""
+ },
+ "tutanota.com": {
+  "level": "key",
+  "doc": "https://tuta.com/support/#2fa",
+  "notes": ""
+ },
+ "twingate.com": {
+  "level": "key",
+  "doc": "https://www.twingate.com/docs/two-factor-authentication-security-policies",
+  "notes": ""
+ },
+ "twitter.com": {
+  "level": "key",
+  "doc": "https://help.x.com/en/managing-your-account/two-factor-authentication",
+  "notes": ""
+ },
+ "ubank.com.au": {
+  "level": "passkey",
+  "doc": "https://www.ubank.com.au/help/current/app-and-online-banking/passkeys/how-do-i-add-passkeys-to-sign-in-to-my-ubank-app",
+  "notes": ""
+ },
+ "ubc.ca": {
+  "level": "key",
+  "doc": "https://it.ubc.ca/mfa",
+  "notes": ""
+ },
+ "uber.com": {
+  "level": "passkey",
+  "doc": "https://help.uber.com/riders/article/-?nodeId=61701cda-3615-43b2-8187-1440e91035d8",
+  "notes": ""
+ },
+ "ubereats.com": {
+  "level": "passkey",
+  "doc": "https://help.uber.com/riders/article/-?nodeId=61701cda-3615-43b2-8187-1440e91035d8",
+  "notes": ""
+ },
+ "ucdavis.edu": {
+  "level": "key",
+  "doc": "https://movetoduo.ucdavis.edu/",
+  "notes": ""
+ },
+ "uci.edu": {
+  "level": "otp",
+  "doc": "https://www.oit.uci.edu/services/accounts-passwords/duo/",
+  "notes": ""
+ },
+ "ucla.edu": {
+  "level": "key",
+  "doc": "https://dts.ucla.edu/products-services/security/multi-factor-authentication/activate-ucla-logon-mfa",
+  "notes": ""
+ },
+ "ucmerced.edu": {
+  "level": "key",
+  "doc": "https://it.ucmerced.edu/2FA",
+  "notes": ""
+ },
+ "ucr.edu": {
+  "level": "key",
+  "doc": "https://its.ucr.edu/mfa",
+  "notes": ""
+ },
+ "ucsc.edu": {
+  "level": "otp",
+  "doc": "https://slughub.ucsc.edu/its?id=kb_article&sysparm_article=KB0021200",
+  "notes": ""
+ },
+ "ucsd.edu": {
+  "level": "key",
+  "doc": "https://blink.ucsd.edu/technology/security/services/two-step-login/",
+  "notes": ""
+ },
+ "ucsf.edu": {
+  "level": "otp",
+  "doc": "https://it.ucsf.edu/service/multi-factor-authentication-duo",
+  "notes": ""
+ },
+ "uidaho.edu": {
+  "level": "key",
+  "doc": "https://support.uidaho.edu/TDClient/KB/ArticleDet?ID=109",
+  "notes": ""
+ },
+ "ukfast.co.uk": {
+  "level": "otp",
+  "doc": "https://github.com/2factorauth/twofactorauth/pull/997#issuecomment-77708501",
+  "notes": ""
+ },
+ "umich.edu": {
+  "level": "key",
+  "doc": "https://www.safecomputing.umich.edu/two-factor-authentication",
+  "notes": ""
+ },
+ "uni-marburg.de": {
+  "level": "otp",
+  "doc": "https://www.uni-marburg.de/de/hrz/dienste/2fa",
+  "notes": ""
+ },
+ "uq.edu.au": {
+  "level": "key",
+  "doc": "https://my.uq.edu.au/information-and-services/information-technology/uq-accounts-and-passwords/multi-factor-authentication-mfa",
+  "notes": ""
+ },
+ "usbank.com": {
+  "level": "passkey",
+  "doc": "https://www.usbank.com/online-mobile-banking/passkey.html",
+  "notes": ""
+ },
+ "uwaterloo.ca": {
+  "level": "key",
+  "doc": "https://uwaterloo.ca/two-factor-authentication/",
+  "notes": ""
+ },
+ "va.gov": {
+  "level": "key",
+  "doc": "https://www.va.gov/resources/verifying-your-identity-on-vagov",
+  "notes": ""
+ },
+ "vanguard.com": {
+  "level": "key",
+  "doc": "https://investor.vanguard.com/security/security-keys",
+  "notes": "Security keys can not be used to log in to mobile app or mobile website."
+ },
+ "vaultcord.com": {
+  "level": "key",
+  "doc": "https://docs.vaultcord.com/misc/multi-factor-authentication",
+  "notes": ""
+ },
+ "vcu.edu": {
+  "level": "key",
+  "doc": "https://ts.vcu.edu/askit/essential-computing/information-security/2factor/",
+  "notes": ""
+ },
+ "veracode.com": {
+  "level": "key",
+  "doc": "https://help.veracode.com/r/t_configure_mfa",
+  "notes": ""
+ },
+ "vercel.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "vicroads.vic.gov.au": {
+  "level": "passkey",
+  "doc": "https://www.vicroads.vic.gov.au/online-services/help-centre/personal-help-centre/passkeys",
+  "notes": "Passkeys are not available on myVicRoads business accounts."
+ },
+ "virginmedia.com": {
+  "level": "passkey",
+  "doc": "https://www.virginmedia.com/help/account/what-is-device-authentication",
+  "notes": ""
+ },
+ "visma.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "visma.fi": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "visma.net": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "visma.no": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "visma.se": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "visualstudio.microsoft.com": {
+  "level": "passkey",
+  "doc": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-passwordless",
+  "notes": ""
+ },
+ "vivaldi.com": {
+  "level": "key",
+  "doc": "https://help.vivaldi.com/services/account/two-factor-authentication/",
+  "notes": ""
+ },
+ "vivaldi.net": {
+  "level": "key",
+  "doc": "https://help.vivaldi.com/services/account/two-factor-authentication/",
+  "notes": ""
+ },
+ "vk.com": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "vk.ru": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "vse.cz": {
+  "level": "key",
+  "doc": "https://ci.vse.cz/english/support/procedures/multi-factor-authentication-in-microsoft-365/",
+  "notes": ""
+ },
+ "vt.edu": {
+  "level": "otp",
+  "doc": "https://www.tech.it.vt.edu/2factor/",
+  "notes": ""
+ },
+ "vultr.com": {
+  "level": "otp",
+  "doc": "https://www.vultr.com/docs/using-two-factor-authentication-to-login-to-vultr-control-panel",
+  "notes": ""
+ },
+ "walmart.com": {
+  "level": "passkey",
+  "doc": "https://www.walmart.com/help/article/passkeys/79bc4a57374146c497ebe3bf8d4f9b10",
+  "notes": ""
+ },
+ "washington.edu": {
+  "level": "otp",
+  "doc": "https://itconnect.uw.edu/security/uw-netids/2fa/",
+  "notes": ""
+ },
+ "wealthsimple.com": {
+  "level": "passkey",
+  "doc": "https://help.wealthsimple.com/hc/articles/45953732950939",
+  "notes": ""
+ },
+ "web.mit.edu": {
+  "level": "otp",
+  "doc": "https://kb.mit.edu/confluence/display/istcontrib/Duo+Authentication+Landing+Page",
+  "notes": ""
+ },
+ "webgate.ec.europa.eu": {
+  "level": "key",
+  "doc": "https://webgate.ec.europa.eu/cas/manuals/EU_Login_Tutorial.pdf",
+  "notes": ""
+ },
+ "weclapp.com": {
+  "level": "key",
+  "doc": "https://doc.weclapp.com/en/documentation/dein-start-mit-weclapp/2-my-weclapp-personal-master-and-contact-data/2-4-security/2-factor-authentication/",
+  "notes": ""
+ },
+ "weebly.com": {
+  "level": "passkey",
+  "doc": "https://squareup.com/help/article/8460",
+  "notes": ""
+ },
+ "wefunder.com": {
+  "level": "key",
+  "doc": "https://help.wefunder.com/getting-started-for-investors/how-secure-is-my-account",
+  "notes": "Setting up 2FA with TOTP or Security Key requires adding a phone number."
+ },
+ "wellsfargo.com": {
+  "level": "passkey",
+  "doc": "https://www.wellsfargo.com/help/security-and-fraud/passkey-faqs/",
+  "notes": ""
+ },
+ "whatsapp.com": {
+  "level": "passkey",
+  "doc": "https://faq.whatsapp.com/1850567238795036/",
+  "notes": ""
+ },
+ "wikimedia.org": {
+  "level": "key",
+  "doc": "https://meta.wikimedia.org/wiki/Help:Two-factor_authentication",
+  "notes": ""
+ },
+ "wikipedia.org": {
+  "level": "key",
+  "doc": "https://meta.wikimedia.org/wiki/Help:Two-factor_authentication",
+  "notes": ""
+ },
+ "wisc.edu": {
+  "level": "key",
+  "doc": "https://it.wisc.edu/services/duo-multi-factor-authentication-mfa/",
+  "notes": ""
+ },
+ "wise.com": {
+  "level": "passkey",
+  "doc": "https://wise.com/help/articles/4OTG2Z93XXyaurUviZRg5O/",
+  "notes": ""
+ },
+ "woltlab.com": {
+  "level": "key",
+  "doc": "",
+  "notes": ""
+ },
+ "woolworths.com.au": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "wordpress.com": {
+  "level": "key",
+  "doc": "https://en.support.wordpress.com/security/two-step-authentication/",
+  "notes": ""
+ },
+ "wp.pl": {
+  "level": "key",
+  "doc": "https://pomoc.wp.pl/1login/jak-wlaczyc-i-wylaczyc-logowanie-dwustopniowe",
+  "notes": ""
+ },
+ "x.com": {
+  "level": "key",
+  "doc": "https://help.x.com/en/managing-your-account/two-factor-authentication",
+  "notes": ""
+ },
+ "xbox.com": {
+  "level": "passkey",
+  "doc": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-passwordless",
+  "notes": ""
+ },
+ "yahoo.co.jp": {
+  "level": "passkey",
+  "doc": "",
+  "notes": ""
+ },
+ "yahoo.com": {
+  "level": "key",
+  "doc": "https://help.yahoo.com/kb/SLN5013.html",
+  "notes": "At least two account recovery methods are required to set up authenticator app codes."
+ },
+ "yammer.com": {
+  "level": "passkey",
+  "doc": "https://support.microsoft.com/en-us/account-billing/how-to-use-two-step-verification-with-your-microsoft-account-c7910146-672f-01e9-50a0-93b4585e7eb4",
+  "notes": ""
+ },
+ "yorku.ca": {
+  "level": "key",
+  "doc": "https://infosec.yorku.ca/2FA",
+  "notes": ""
+ },
+ "youtube.com": {
+  "level": "key",
+  "doc": "https://safety.google/authentication/",
+  "notes": ""
+ },
+ "zerotier.com": {
+  "level": "key",
+  "doc": "",
+  "notes": ""
+ },
+ "zoho.com": {
+  "level": "key",
+  "doc": "https://help.zoho.com/portal/kb/articles/mfa-introduction",
+  "notes": ""
+ }
+}
