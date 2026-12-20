@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Hardware Key Radar",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "See at a glance whether a site supports hardware security keys such as YubiKey.",
   "icons": {
     "16": "icons/green-16.png",
