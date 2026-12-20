@@ -1,0 +1,113 @@
+name: Release
+
+on:
+  push:
+    branches:
+      - "main"
+      - "release/**"
+    paths-ignore:
+      - "**.md"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      # With no tags yet, the first release takes its version from manifest.json.
+      - name: Set the first version
+        run: |
+          if [ -z "$(git tag --list)" ]; then
+            git tag "v$(jq -r .version manifest.json)"
+          fi
+
+      # Only calculates the version, locally: commit, tag, release branch and CHANGELOG.md.
+      # Nothing is pushed until manifest.json has the new version and the archive is built.
+      - name: Calculate version
+        id: version
+        uses: kvendingoldo/git-flow-action@v2.15.0
+        with:
+          primary_branch: "main"
+          auto_release_branches: "main"
+          tag_prefix_release: "v"
+          enable_git_push: "false"
+          enable_github_release: "false"
+
+      - name: Write version to manifest.json
+        env:
+          TAG: ${{ steps.version.outputs.version }}
+        run: |
+          # The action runs in a container as root and leaves root-owned files behind.
+          sudo chown -R "$(id -u):$(id -g)" .
+          version="${TAG#v}"
+          sed -i -E "s/(\"version\"[[:space:]]*:[[:space:]]*\")[^\"]*/\1${version}/" manifest.json
+          jq -e --arg v "$version" '.version == $v' manifest.json
+
+      - name: Build archive
+        id: archive
+        env:
+          TAG: ${{ steps.version.outputs.version }}
+        run: |
+          files=(manifest.json background.js lib.js popup.html popup.js sites.json icons LICENSE THIRD_PARTY_NOTICES.md)
+          ls -d "${files[@]}" > /dev/null
+          jq empty sites.json
+          archive="$RUNNER_TEMP/hardware-key-radar-${TAG}.zip"
+          zip -r "$archive" "${files[@]}"
+          echo "path=$archive" >> "$GITHUB_OUTPUT"
+
+      - name: Push version commit and tag
+        env:
+          TAG: ${{ steps.version.outputs.version }}
+        run: |
+          if [ -n "$(git ls-remote --tags origin "refs/tags/$TAG")" ]; then
+            echo "Tag $TAG is already on GitHub, nothing to push"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manifest.json
+          if ! git diff --cached --quiet; then
+            if [ "$(git rev-parse HEAD)" = "$GITHUB_SHA" ]; then
+              git commit -m "chore(release): version $TAG [skip ci]"
+            else
+              # Add manifest.json to the release commit made by the action.
+              git commit --amend --no-edit
+            fi
+            git tag -f "$TAG"
+          fi
+          refs=("HEAD:refs/heads/$GITHUB_REF_NAME" "refs/tags/$TAG")
+          version="${TAG#v}"
+          branch="release/${version%.*}"
+          if [ "$GITHUB_REF_NAME" = "main" ] && git show-ref --verify --quiet "refs/heads/$branch"; then
+            git branch -f "$branch" HEAD
+            refs+=("refs/heads/$branch")
+          fi
+          # All or nothing: a failure here leaves the repository as it was.
+          git push --atomic origin "${refs[@]}"
+
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.version.outputs.version }}
+          ARCHIVE: ${{ steps.archive.outputs.path }}
+        run: |
+          if gh release view "$TAG" > /dev/null 2>&1; then
+            gh release upload "$TAG" "$ARCHIVE" --clobber
+            exit 0
+          fi
+          notes="$RUNNER_TEMP/notes.md"
+          # The top section of CHANGELOG.md, if it is about this version.
+          if [ -f CHANGELOG.md ]; then
+            awk -v head="## $TAG " 'index($0, "## ") == 1 { on = (index($0, head) == 1); next } on' CHANGELOG.md > "$notes"
+          fi
+          [ -s "$notes" ] || echo "Release $TAG" > "$notes"
+          gh release create "$TAG" "$ARCHIVE" --verify-tag --title "Hardware Key Radar $TAG" --notes-file "$notes"
