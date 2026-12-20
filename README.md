@@ -14,16 +14,7 @@ Click it for details and a link to setup instructions.
 **Chrome, Edge, Brave, Yandex Browser**
 1. Unzip the archive into a folder you won't delete.
 2. Open `chrome://extensions` and turn on "Developer mode".
-3. Click "Load unpacked" and choose the `hardware-key-radar` folder.
-
-**Firefox**
-1. Open `about:debugging#/runtime/this-firefox`.
-2. Click "Load Temporary Add-on" and choose `manifest.json`.
-
-Firefox needs its own `manifest.json`, so use the Firefox archive.
-
-Firefox removes temporary add-ons when it restarts. To install it permanently, get the
-archive signed at https://addons.mozilla.org/developers/ (free, choose "On your own").
+3. Click "Load unpacked" and choose the unzipped folder.
 
 ## Privacy
 
@@ -31,10 +22,7 @@ archive signed at https://addons.mozilla.org/developers/ (free, choose "On your 
 the icon by itself. The extension can't see which sites you visit. It learns the address of the
 current tab only when you click the icon.
 
-**Firefox:** the extension reads tab addresses and looks them up in a database stored on your
-computer.
-
-In both browsers, the addresses of sites you visit are never sent anywhere. About once a week the
+The addresses of sites you visit are never sent anywhere. About once a week the
 extension downloads a fresh copy of the whole database from 2fa.directory.
 
 ## Data
